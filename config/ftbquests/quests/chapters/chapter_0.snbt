@@ -1,0 +1,739 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_0"
+	group: "2DA2F4F4985FC2B1"
+	icon: "minecraft:crafting_table"
+	id: "3E87EB4F9E09608A"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Welcome!"
+				"or welcome back! i guess..."
+				""
+				"lets get started then. you know the deal"
+				""
+				"punch chairs, tables, desks, etc."
+				"and get some wood"
+				"{@pagebreak}"
+				"Liminal Industries - Ouroboros"
+				""
+				"is a cool modpack i made to stave off the need for difficulty"
+				"everything in here is subject to change and not final"
+				"keep an eye out for updates whenever i do decide to update the pack"
+			]
+			icon: "refurbished_furniture:oak_chair"
+			id: "5D61CC9AF4B131C5"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "448BA1E4F4E887E8"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "item_tag(backrooms:wooden_furniture)"
+					}
+				}
+				type: "item"
+			}]
+			title: "Everything Must Go!!!"
+			x: -1.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["5D61CC9AF4B131C5"]
+			description: [
+				"As you can see, you did &lnot&r get planks from the furniture you break"
+				""
+				"welcome to the first hurdle!"
+				""
+				"&lScrapwood&r"
+				""
+				""
+				"pretty much your goal right now is to get lots of this stuff"
+				"so you can make some tools from it"
+			]
+			id: "713DB7EF5F3A7F6F"
+			tasks: [{
+				id: "0E84B64BCC10D30F"
+				item: "ouro:scrapwood"
+				type: "item"
+			}]
+			title: "Whats this now?"
+			x: -1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"713DB7EF5F3A7F6F"
+				"5AC0D8FF38E8281D"
+			]
+			description: [
+				"So as youve noticed by now, you dont really GET tools, and you just have pieces"
+				""
+				"well to make those pieces into tools you hold the stick in your offhand and the tool head in your main hand"
+				"and you right click into the air, but as youve probably noticed that you get an incomplete knife..."
+				""
+				"you need to make some cloth tape and do the same right click method with it to fix it up!"
+				""
+				"(by the way, the incomplete knife snaps on 1 use when you cut the carpet... keep that in mind!!!)"
+			]
+			icon: {
+				Count: 1
+				id: "ouro:incomplete_scrapwood_knife"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "16751F5E2BA7272C"
+			tasks: [
+				{
+					id: "4F6E143E6F2C5C5E"
+					item: "ouro:scrapwood_stick"
+					type: "item"
+				}
+				{
+					id: "0DA46B720D8B2282"
+					item: "ouro:scrapwood_knife_head"
+					type: "item"
+				}
+				{
+					id: "2996B29C4CE310B2"
+					item: {
+						Count: 1
+						id: "ouro:incomplete_scrapwood_knife"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Do you want to play a game?"
+			x: -1.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["16751F5E2BA7272C"]
+			description: [
+				"by mixing together 3 carpet string you can make some cloth tape"
+				""
+				"put that cloth tape in your offhand with the incomplete tool in your main hand"
+				"then right click to assemble a scrapwood tool"
+				""
+				"pretty neat, eh?"
+			]
+			icon: "ouro:carpet_string"
+			id: "6D2E9F2CAD71B525"
+			tasks: [
+				{
+					id: "68FD5AA320A4C78D"
+					item: "ouro:carpet_string"
+					type: "item"
+				}
+				{
+					id: "6CC0B1D052F9A797"
+					item: "ouro:cloth_tape"
+					type: "item"
+				}
+			]
+			title: "Wheres my string!?!"
+			x: -3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["713DB7EF5F3A7F6F"]
+			description: [
+				"you can use 4 scrapwood to make a board of it!"
+				""
+				"this is currently useless until i add concrete processors"
+				"into the pack and by that i mean i fix the current concrete processor"
+				"to have a scrapwood board on top...."
+			]
+			id: "5AC0D8FF38E8281D"
+			subtitle: "not yet.... W.I.P"
+			tasks: [{
+				id: "09A9A7F3CF42046A"
+				item: "ouro:scrapwood_board"
+				type: "item"
+			}]
+			title: "are we doing ae2?"
+			x: 1.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"16751F5E2BA7272C"
+				"6D2E9F2CAD71B525"
+			]
+			description: [
+				"now that you have some real equipment, lets get to the fun part!"
+				""
+				"we need to progress to make the crafting table now. "
+				"no more wasting time!"
+			]
+			icon: {
+				Count: 1
+				id: "ouro:scrapwood_knife"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2C9DAB9FB6A84A30"
+			tasks: [
+				{
+					id: "698F1A8AC3ADF4D8"
+					item: {
+						Count: 1
+						id: "ouro:scrapwood_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4FA7D48EE5AF4F6E"
+					item: {
+						Count: 1
+						id: "ouro:scrapwood_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "60BE49455C022BCF"
+					item: {
+						Count: 1
+						id: "ouro:scrapwood_knife"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Finally.. Tools"
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6E165098E224E8D0"]
+			id: "400BE3CEC41975EF"
+			tasks: [{
+				id: "4F229A8DD3319B8A"
+				item: "kubejs:concrete_piece"
+				type: "item"
+			}]
+			title: "ROCK AND... Concrete?"
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"400BE3CEC41975EF"
+				"5AC0D8FF38E8281D"
+				"60D7D277AB21D539"
+			]
+			hide_dependent_lines: true
+			id: "0FC1BE37978E5562"
+			tasks: [{
+				id: "06D228445BB4CC81"
+				item: "ouro:reinforced_processor"
+				type: "item"
+			}]
+			title: "Smart Rocks™"
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2C9DAB9FB6A84A30"]
+			description: [
+				"As i assume youve seen"
+				"there isnt really concrete under the carpet"
+				""
+				"just some hardwood flooring.."
+				""
+				"well lets fix that!"
+				"take that axe you got and smack"
+				"the hardwood to expose that concrete we're all familiar with!"
+				"{@pagebreak}"
+				"Also heres the thing..."
+				""
+				"hard wood floors dont regenerate!"
+				""
+				"so if you dont want carpet in your precious rooms. "
+				"dont remove the hard wood!"
+			]
+			id: "6E165098E224E8D0"
+			tasks: [{
+				id: "52987DCA9682B90A"
+				item: "ouro:hardwood_board"
+				type: "item"
+			}]
+			title: "Not your usual playthrough!"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0FC1BE37978E5562"
+				"60D7D277AB21D539"
+			]
+			description: [
+				"If you were expecting something"
+				""
+				"then sadly no, there is no AE2 questline in chapter 0 at the moment"
+			]
+			disable_toast: true
+			id: "61B01500A1912317"
+			optional: true
+			tasks: [{
+				id: "1AFC67FDE643FBF7"
+				item: "ouro:reinforced_circuit"
+				type: "item"
+			}]
+			title: "WIP AE2 QUESTLINE"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5AC0D8FF38E8281D"]
+			description: [
+				"You can make cutting boards with 3 scrapwood boards and 1 scrapwood stick"
+				""
+				"you'll use this for some crafts later down the line"
+			]
+			id: "07BF9942676475E8"
+			tasks: [{
+				id: "6DA332631FF091B7"
+				item: "farmersdelight:cutting_board"
+				type: "item"
+			}]
+			title: "Crafting Table But Worse"
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2C9DAB9FB6A84A30"]
+			icon: "kubejs:cut_carpet"
+			id: "764414CC1D6B37E6"
+			tasks: [
+				{
+					id: "72244E101851A538"
+					item: "kubejs:cut_carpet"
+					type: "item"
+				}
+				{
+					id: "10D6C851CF4AEE41"
+					item: "kubejs:wallpaper"
+					type: "item"
+				}
+			]
+			title: "Vandalism!"
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"07BF9942676475E8"
+				"400BE3CEC41975EF"
+			]
+			description: [
+				"When you break down concrete pieces with a pickaxe on a cutting board"
+				"you have a chance to get yourself some Flint!"
+				""
+				"now make a Flint And Flint and use that with some concrete pieces"
+				"to make yourself a Furnace!!"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:flint_and_steel"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "209170241BFD3AFC"
+			tasks: [
+				{
+					count: 2L
+					id: "7379FA7F48F0353B"
+					item: "minecraft:flint"
+					type: "item"
+				}
+				{
+					id: "13727AE135833479"
+					item: {
+						Count: 1
+						id: "minecraft:flint_and_steel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Rock Smash!"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"209170241BFD3AFC"
+				"1343319EB4A31954"
+			]
+			id: "426B1A01DA11E0D9"
+			tasks: [{
+				icon: "minecraft:furnace"
+				id: "03665C416199399C"
+				observe_type: 0
+				timer: 0L
+				title: "Furnace"
+				to_observe: "minecraft:furnace"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"426B1A01DA11E0D9"
+				"764414CC1D6B37E6"
+			]
+			description: [
+				"You can get some ash by smelting Cut Carpet or Wallpaper in a Furnace"
+				"mixing 4 tiny ash gets you 1 small ash"
+				"and 4 small ash gets you 1 regular ash"
+				"{@pagebreak}"
+				"Fun Fact of the day!"
+				"you wont need ash until Chapter 1"
+			]
+			id: "1EE092A29AE148E1"
+			tasks: [{
+				id: "03895D6EBF939B07"
+				item: "ouro:tiny_ash_pile"
+				type: "item"
+			}]
+			title: "FIAH!"
+			x: -3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["426B1A01DA11E0D9"]
+			description: [
+				"Remember the Hardwood you mined?"
+				"Good!"
+				""
+				"your gonna smelt that in the furnace to melt off the Polish from the hardwood, and you get some plywood in return!"
+			]
+			id: "462F31921DC41B22"
+			tasks: [{
+				id: "6E50299BAF4AF51F"
+				item: "ouro:plywood_board"
+				type: "item"
+			}]
+			title: "Unsealing the Planks"
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5AC0D8FF38E8281D"]
+			description: [
+				"Toolkits can be used to dismantle complex blocks like ovens, fridges, etc."
+				"the better the tool kit the more rewards you get."
+				""
+				"you can also use toolkits for early game circuits!"
+			]
+			id: "60D7D277AB21D539"
+			tasks: [{
+				id: "6E88378443D2697C"
+				item: "ouro:scrapwood_toolkit"
+				type: "item"
+			}]
+			title: "Engineer's Best Friend!"
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5D61CC9AF4B131C5"]
+			icon: {
+				Count: 1
+				id: "eccentrictome:tome"
+				tag: {
+					"eccentrictome:mods": { }
+				}
+			}
+			id: "5B72F2D45D679F10"
+			rewards: [{
+				id: "0504D93D75F3B079"
+				item: {
+					Count: 1
+					id: "eccentrictome:tome"
+					tag: {
+						Enchantments: [ ]
+						"eccentrictome:mods": {
+							actuallyadditions: {
+								0: {
+									Count: 1b
+									id: "actuallyadditions:booklet"
+									tag: {
+										Enchantments: [ ]
+									}
+								}
+							}
+							ae2: {
+								0: {
+									Count: 1b
+									id: "ae2:guide"
+									tag: {
+										Enchantments: [ ]
+									}
+								}
+							}
+							botania: {
+								0: {
+									Count: 1b
+									id: "botania:lexicon"
+								}
+							}
+							eidolon: {
+								0: {
+									Count: 1b
+									id: "eidolon:codex"
+									tag: {
+										Enchantments: [ ]
+									}
+								}
+							}
+							ftbquests: {
+								0: {
+									Count: 1b
+									id: "ftbquests:book"
+									tag: {
+										Enchantments: [ ]
+									}
+								}
+							}
+							immersiveengineering: {
+								0: {
+									Count: 1b
+									id: "immersiveengineering:manual"
+								}
+							}
+							patchouli: {
+								0: {
+									Count: 1b
+									id: "patchouli:guide_book"
+									tag: {
+										"patchouli:book": "patchouli:summoning"
+									}
+								}
+								1: {
+									Count: 1b
+									id: "patchouli:guide_book"
+									tag: {
+										Enchantments: [ ]
+										"patchouli:book": "patchouli:reality_frame"
+									}
+								}
+							}
+							tconstruct: {
+								0: {
+									Count: 1b
+									id: "tconstruct:materials_and_you"
+								}
+							}
+						}
+						"eccentrictome:version": 1
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62163448558BC2F9"
+				title: "i wish for knowledge"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["5D61CC9AF4B131C5"]
+			description: [
+				"The more you automate the easier this pack gets, but it will never be too easy"
+				""
+				"doing everything by hand will have you lag behind alot when playing"
+				"so just keep in mind to look for automation quests and how to automate stuff"
+			]
+			icon: "refurbished_furniture:wrench"
+			id: "06406ABBD47752F0"
+			tasks: [{
+				id: "6FB5FBDA777FBF2E"
+				title: "Automate EVERYTHING"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"1EE092A29AE148E1"
+				"462F31921DC41B22"
+			]
+			description: [
+				"just kidding!"
+				""
+				"youll only need ash for this toolkit though, thats all the use ash is gonna give you right now, i suggest keeping it all in tiny form"
+				"cause then you can make lots of these toolkits"
+			]
+			id: "78F49DA5816903A1"
+			tasks: [{
+				id: "6B41A9F2C749E5A7"
+				item: "ouro:plywood_toolkit"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["78F49DA5816903A1"]
+			description: [
+				"Blast Furnaces can be used to smelt copper pipes into copper nuggets"
+				""
+				"though, it will waste alot of the copper you can gain"
+			]
+			icon: "minecraft:blast_furnace"
+			id: "5FF0C14E9010315F"
+			tasks: [
+				{
+					count: 16L
+					id: "62B8E1C69B3B9391"
+					item: { Count: 16, id: "create:fluid_pipe" }
+					type: "item"
+				}
+				{
+					icon: "minecraft:blast_furnace"
+					id: "749785A4FE3193C4"
+					observe_type: 0
+					timer: 0L
+					title: "Blast Furnace"
+					to_observe: "minecraft:blast_furnace"
+					type: "observation"
+				}
+			]
+			title: "better furnace"
+			x: -2.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["462F31921DC41B22"]
+			description: [
+				"Mixing 4 Plywood Boards give you 1 Solid block of Plywood"
+				""
+				"which will be the base of the crafting table!"
+			]
+			id: "2A0B267DDCEF71F4"
+			tasks: [{
+				id: "1615D50B0B6D29E4"
+				item: "ouro:plywood"
+				type: "item"
+			}]
+			title: "Solid Wood!"
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"462F31921DC41B22"
+				"5FF0C14E9010315F"
+			]
+			description: [
+				"With 3 Plywood Boards and 1 Copper Ingot you can make the final toolkit of chapter 0"
+				"and the start of chapter 1!!!"
+				""
+				"right click this onto a plywood block now!"
+			]
+			id: "7E03DF4A4E85E9AF"
+			tasks: [{
+				id: "4D88436427468BC8"
+				item: "ouro:crafting_toolkit"
+				type: "item"
+			}]
+			title: "Almost Ready!"
+			x: -2.0d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"7E03DF4A4E85E9AF"
+				"2A0B267DDCEF71F4"
+			]
+			description: [
+				"By right clicking the crafting toolkit onto some Plywood you can make a Crafting Table!"
+				""
+				"and with that chapter 0 is finished!"
+			]
+			id: "2B3A336FC6680750"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				icon: "minecraft:crafting_table"
+				id: "518FBB33949F1C98"
+				observe_type: 0
+				timer: 0L
+				title: "Crafting Table"
+				to_observe: "minecraft:crafting_table"
+				type: "observation"
+			}]
+			title: "10,000 Hours!"
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["07BF9942676475E8"]
+			description: [
+				"cutting scrapwood boards on a cutting board with an axe will result in you getting some cardboard!"
+				""
+				"with a 50% chance you better be lucky with spawns and chances!"
+			]
+			id: "1343319EB4A31954"
+			tasks: [{
+				id: "31EF94D0AD573B7E"
+				item: "ouro:cardboard"
+				type: "item"
+			}]
+			title: "Expensive Worse Coal"
+			x: 2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["60D7D277AB21D539"]
+			description: [
+				"In your ventures around the backrooms youll find yourself running out of food quite alot"
+				""
+				"i decided to fix that! now you can cook silverfish chunks and turn them into crunchy bars for the max saturation ive decided for this leg of the pack"
+				""
+				"(right click a furnace with a scrapwood toolkit to make a smoker)"
+			]
+			id: "148CCF3AA2889C5D"
+			tasks: [{
+				icon: "minecraft:smoker"
+				id: "3BAE04FFCDD0E66C"
+				observe_type: 0
+				timer: 0L
+				title: "Smoker"
+				to_observe: "minecraft:smoker"
+				type: "observation"
+			}]
+			title: "Food Ahoy!"
+			x: 2.5d
+			y: 2.5d
+		}
+	]
+	title: "Chapter 0"
+}

@@ -1,0 +1,15 @@
+{
+  "__comment": "Instructions: https://blakesmods.com/docs/cucumber/tags-config",
+  "forge:silicon": "enderio:silicon",
+  "forge:dusts/niter": "thermal:niter_dust",
+  "forge:ingots/titanium": "gtceu:titanium_ingot",
+  "forge:dusts/saltpeter": "gtceu:saltpeter_dust",
+  "forge:ingots/graphite": "null",
+  "forge:rubber": "faktocraft:rubber",
+  "forge:gems/peridot": "alltheores:peridot",
+  "forge:ingots/chrome": "null",
+  "forge:ingots/mithril": "null",
+  "forge:ingots/iridium": "alltheores:iridium_ingot",
+  "forge:ingots/tungsten": "gtceu:tungsten_ingot",
+  "forge:ingots/platinum": "alltheores:platinum_ingot"
+}

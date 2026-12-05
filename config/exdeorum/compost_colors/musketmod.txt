@@ -1,0 +1,3 @@
+// Compost colors for musketmod. You may add your own colors, change existing ones, or remove colors that aren't needed.
+cartridge, #fbfcfc
+musket_upgrade_smithing_template, #aba5a5

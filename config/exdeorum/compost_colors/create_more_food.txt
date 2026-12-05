@@ -1,0 +1,9 @@
+// Compost colors for create_more_food. You may add your own colors, change existing ones, or remove colors that aren't needed.
+chocoapple, #87403a
+chocosweetroll, #9d7354
+gelsweetroll, #e1f2b1
+pizza, #d69a18
+torso_stuffed_potato, #fcb572
+torsoapple, #ff9daf
+torsosweetberries, #937386
+torsosweetroll, #ffc6c0

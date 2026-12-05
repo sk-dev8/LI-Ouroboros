@@ -1,0 +1,92 @@
+
+#Wooden Cobblestone Generator
+[wooden_cobble_gen]
+	#Speed of the Wooden Cobblestone Generator (ticks per cobblestone)
+	#Range: > 1
+	wooden_cobble_gen_speed = 100
+	#The storage capacity of the Wooden Cobblestone Generator
+	#Range: > 1
+	wooden_cobble_gen_output = 8
+	#Valid blocks for cobblestone generators at any side. Format: "checkforblock;outputblock", it also supports multiple outputblock with comma, if it does not match any then it will return Cobblestone.
+	wooden_cobble_genValidBlocks = ["minecraft:stone;minecraft:stone,minecraft:cobblestone", "minecraft:cobblestone;minecraft:cobblestone", "minecraft:deepslate;minecraft:cobbled_deepslate", "minecraft:cobbled_deepslate;minecraft:cobbled_deepslate", "minecraft:tuff;minecraft:tuff", "minecraft:netherrack;minecraft:netherrack", "minecraft:basalt;minecraft:basalt", "minecraft:blackstone;minecraft:blackstone", "minecraft:andesite;minecraft:andesite", "minecraft:diorite;minecraft:diorite", "minecraft:granite;minecraft:granite", "minecraft:end_stone;minecraft:end_stone"]
+
+#Stone Cobblestone Generator
+[stone_cobble_gen]
+	#Speed of the Stone Cobblestone Generator (ticks per cobblestone)
+	#Range: > 1
+	stone_cobble_gen_speed = 80
+	#The storage capacity of the Stone Cobblestone Generator
+	#Range: > 1
+	stone_cobble_gen_output = 16
+	#Valid blocks for cobblestone generators at any side. Format: "checkforblock;outputblock", it also supports multiple outputblock with comma, if it does not match any then it will return Cobblestone.
+	stone_cobble_genValidBlocks = ["minecraft:stone;minecraft:stone,minecraft:cobblestone", "minecraft:cobblestone;minecraft:cobblestone", "minecraft:deepslate;minecraft:cobbled_deepslate", "minecraft:cobbled_deepslate;minecraft:cobbled_deepslate", "minecraft:tuff;minecraft:tuff", "minecraft:netherrack;minecraft:netherrack", "minecraft:basalt;minecraft:basalt", "minecraft:blackstone;minecraft:blackstone", "minecraft:andesite;minecraft:andesite", "minecraft:diorite;minecraft:diorite", "minecraft:granite;minecraft:granite", "minecraft:end_stone;minecraft:end_stone"]
+
+#Iron Cobblestone Generator
+[iron_cobble_gen]
+	#Speed of the Iron Cobblestone Generator (ticks per cobblestone)
+	#Range: > 1
+	iron_cobble_gen_speed = 60
+	#The storage capacity of the Iron Cobblestone Generator
+	#Range: > 1
+	iron_cobble_gen_output = 32
+	#Valid blocks for cobblestone generators at any side. Format: "checkforblock;outputblock", it also supports multiple outputblock with comma, if it does not match any then it will return Cobblestone.
+	iron_cobble_genValidBlocks = ["minecraft:stone;minecraft:stone,minecraft:cobblestone", "minecraft:cobblestone;minecraft:cobblestone", "minecraft:deepslate;minecraft:cobbled_deepslate", "minecraft:cobbled_deepslate;minecraft:cobbled_deepslate", "minecraft:tuff;minecraft:tuff", "minecraft:netherrack;minecraft:netherrack", "minecraft:basalt;minecraft:basalt", "minecraft:blackstone;minecraft:blackstone", "minecraft:andesite;minecraft:andesite", "minecraft:diorite;minecraft:diorite", "minecraft:granite;minecraft:granite", "minecraft:end_stone;minecraft:end_stone"]
+
+#Gold Cobblestone Generator
+[gold_cobble_gen]
+	#Speed of the Gold Cobblestone Generator (ticks per cobblestone)
+	#Range: > 1
+	gold_cobble_gen_speed = 40
+	#The storage capacity of the Gold Cobblestone Generator
+	#Range: > 1
+	gold_cobble_gen_output = 64
+	#Valid blocks for cobblestone generators at any side. Format: "checkforblock;outputblock", it also supports multiple outputblock with comma, if it does not match any then it will return Cobblestone.
+	gold_cobble_genValidBlocks = ["minecraft:stone;minecraft:stone,minecraft:cobblestone", "minecraft:cobblestone;minecraft:cobblestone", "minecraft:deepslate;minecraft:cobbled_deepslate", "minecraft:cobbled_deepslate;minecraft:cobbled_deepslate", "minecraft:tuff;minecraft:tuff", "minecraft:netherrack;minecraft:netherrack", "minecraft:basalt;minecraft:basalt", "minecraft:blackstone;minecraft:blackstone", "minecraft:andesite;minecraft:andesite", "minecraft:diorite;minecraft:diorite", "minecraft:granite;minecraft:granite", "minecraft:end_stone;minecraft:end_stone"]
+
+#Diamond Cobblestone Generator
+[diamond_cobble_gen]
+	#Speed of the Diamond Cobblestone Generator (ticks per cobblestone)
+	#Range: > 1
+	diamond_cobble_gen_speed = 20
+	#The storage capacity of the Diamond Cobblestone Generator
+	#Range: > 1
+	diamond_cobble_gen_output = 128
+	#Valid blocks for cobblestone generators at any side. Format: "checkforblock;outputblock", it also supports multiple outputblock with comma, if it does not match any then it will return Cobblestone.
+	diamond_cobble_genValidBlocks = ["minecraft:stone;minecraft:stone,minecraft:cobblestone", "minecraft:cobblestone;minecraft:cobblestone", "minecraft:deepslate;minecraft:cobbled_deepslate", "minecraft:cobbled_deepslate;minecraft:cobbled_deepslate", "minecraft:tuff;minecraft:tuff", "minecraft:netherrack;minecraft:netherrack", "minecraft:basalt;minecraft:basalt", "minecraft:blackstone;minecraft:blackstone", "minecraft:andesite;minecraft:andesite", "minecraft:diorite;minecraft:diorite", "minecraft:granite;minecraft:granite", "minecraft:end_stone;minecraft:end_stone"]
+
+#Emerald Cobblestone Generator
+[emerald_cobble_gen]
+	#Speed of the Emerald Cobblestone Generator (ticks per cobblestone)
+	#Range: > 1
+	emerald_cobble_gen_speed = 10
+	#The storage capacity of the Emerald Cobblestone Generator
+	#Range: > 1
+	emerald_cobble_gen_output = 256
+	#Valid blocks for cobblestone generators at any side. Format: "checkforblock;outputblock", it also supports multiple outputblock with comma, if it does not match any then it will return Cobblestone.
+	emerald_cobble_genValidBlocks = ["minecraft:stone;minecraft:stone,minecraft:cobblestone", "minecraft:cobblestone;minecraft:cobblestone", "minecraft:deepslate;minecraft:cobbled_deepslate", "minecraft:cobbled_deepslate;minecraft:cobbled_deepslate", "minecraft:tuff;minecraft:tuff", "minecraft:netherrack;minecraft:netherrack", "minecraft:basalt;minecraft:basalt", "minecraft:blackstone;minecraft:blackstone", "minecraft:andesite;minecraft:andesite", "minecraft:diorite;minecraft:diorite", "minecraft:granite;minecraft:granite", "minecraft:end_stone;minecraft:end_stone"]
+
+#Netherite Cobblestone Generator
+[netherite_cobble_gen]
+	#Speed of the Netherite Cobblestone Generator (ticks per cobblestone)
+	#Range: > 1
+	netherite_cobble_gen_speed = 5
+	#The storage capacity of the Netherite Cobblestone Generator
+	#Range: > 1
+	netherite_cobble_gen_output = 512
+	#Valid blocks for cobblestone generators at any side. Format: "checkforblock;outputblock", it also supports multiple outputblock with comma, if it does not match any then it will return Cobblestone.
+	netherite_cobble_genValidBlocks = ["minecraft:stone;minecraft:stone,minecraft:cobblestone", "minecraft:cobblestone;minecraft:cobblestone", "minecraft:deepslate;minecraft:cobbled_deepslate", "minecraft:cobbled_deepslate;minecraft:cobbled_deepslate", "minecraft:tuff;minecraft:tuff", "minecraft:netherrack;minecraft:netherrack", "minecraft:basalt;minecraft:basalt", "minecraft:blackstone;minecraft:blackstone", "minecraft:andesite;minecraft:andesite", "minecraft:diorite;minecraft:diorite", "minecraft:granite;minecraft:granite", "minecraft:end_stone;minecraft:end_stone"]
+
+#Creative Cobblestone Generator
+[creative_cobble_gen]
+	#Speed of the Creative Cobblestone Generator (ticks per cobblestone)
+	#Range: > 1
+	creative_cobble_gen_speed = 1
+	#The storage capacity of the Creative Cobblestone Generator
+	#Range: > 1
+	creative_cobble_gen_output = 10240
+	#The yield of the Creative Cobblestone Generator per tick
+	#Range: 1 ~ 64
+	creative_cobble_gen_yield = 2
+	#Valid blocks for cobblestone generators at any side. Format: "checkforblock;outputblock", it also supports multiple outputblock with comma, if it does not match any then it will return Cobblestone.
+	creative_cobble_genValidBlocks = ["minecraft:stone;minecraft:stone,minecraft:cobblestone", "minecraft:cobblestone;minecraft:cobblestone", "minecraft:deepslate;minecraft:cobbled_deepslate", "minecraft:cobbled_deepslate;minecraft:cobbled_deepslate", "minecraft:tuff;minecraft:tuff", "minecraft:netherrack;minecraft:netherrack", "minecraft:basalt;minecraft:basalt", "minecraft:blackstone;minecraft:blackstone", "minecraft:andesite;minecraft:andesite", "minecraft:diorite;minecraft:diorite", "minecraft:granite;minecraft:granite", "minecraft:end_stone;minecraft:end_stone"]
+

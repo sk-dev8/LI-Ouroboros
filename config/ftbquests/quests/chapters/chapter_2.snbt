@@ -1,0 +1,816 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_2"
+	group: "2DA2F4F4985FC2B1"
+	icon: "gtceu:primitive_blast_furnace"
+	id: "79027AD258CB71C7"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["259737F83B02F7D6"]
+			id: "478BA75BAB329EE2"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "2D51A4C6CFFF8523"
+				item: "gtceu:primitive_blast_furnace"
+				type: "item"
+			}]
+			title: "Bigger Blast Furnace"
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["478BA75BAB329EE2"]
+			id: "5FD4A9D735218AED"
+			tasks: [{
+				id: "51C7A276E87A6290"
+				item: {
+					Count: 1
+					id: "ceramicbucket:ceramic_bucket"
+					tag: {
+						Fluid: {
+							Amount: 1000
+							FluidName: "minecraft:lava"
+						}
+					}
+				}
+				type: "item"
+			}]
+			title: "Even Melty-er Rocks"
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["478BA75BAB329EE2"]
+			id: "79DB13738268BD94"
+			tasks: [{
+				id: "7643F4C316413ACE"
+				item: {
+					Count: 1
+					id: "ceramicbucket:ceramic_bucket"
+					tag: {
+						Fluid: {
+							Amount: 1000
+							FluidName: "minecraft:water"
+						}
+					}
+				}
+				type: "item"
+			}]
+			title: "Finally, Water"
+			x: -2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"79DB13738268BD94"
+				"5FD4A9D735218AED"
+			]
+			id: "7EEC069EE34EB4E5"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "5AEC93E5E1EDEF53"
+				item: "minecraft:cobblestone"
+				type: "item"
+			}]
+			title: "Rock And Stone!"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7EEC069EE34EB4E5"]
+			id: "22CD4EB02DCA641C"
+			tasks: [{
+				icon: "botania:apothecary_default"
+				id: "006E726EECBFF958"
+				observe_type: 0
+				timer: 0L
+				title: "Petal Apothecary"
+				to_observe: "botania:apothecary_default"
+				type: "observation"
+			}]
+			title: "Flower Magic!"
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["7EEC069EE34EB4E5"]
+			id: "68938C107BC845C2"
+			tasks: [{
+				id: "7886F17362370764"
+				item: "ouro:small_ash_pile"
+				type: "item"
+			}]
+			title: "Bigger Ash"
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["68938C107BC845C2"]
+			id: "4CACC68E1E563585"
+			tasks: [{
+				id: "48A73158CFCDAFC7"
+				item: "ouro:ash_alloy_nugget"
+				type: "item"
+			}]
+			title: "Chunky Ash"
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"22CD4EB02DCA641C"
+				"68938C107BC845C2"
+			]
+			id: "139B9D4E84953B73"
+			rewards: [{
+				id: "7E465B2CE1A0CCBE"
+				item: "botania:flower_bag"
+				type: "item"
+			}]
+			tasks: [{
+				id: "094E7AD5A373E3BC"
+				item: "botania:fertilizer"
+				type: "item"
+			}]
+			title: "Flower Food"
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4CACC68E1E563585"]
+			id: "726EB7A0F9023F47"
+			tasks: [{
+				id: "09A6B74440AD54DC"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			title: "Ash Metals?"
+			x: -3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["139B9D4E84953B73"]
+			id: "2643E8F7B0D2711B"
+			tasks: [{
+				id: "1C9507CD3CD08F41"
+				item: "botania:pure_daisy"
+				type: "item"
+			}]
+			title: "A Better Flower"
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["22CD4EB02DCA641C"]
+			id: "31092E34435DB2D7"
+			tasks: [
+				{
+					id: "5E6594AD36212FDA"
+					item: "thermal:redstone_mushroom_spores"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3829EDE1D4F48CFB"
+					item: { Count: 2, id: "minecraft:redstone" }
+					type: "item"
+				}
+			]
+			title: "Energized Spores"
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["22CD4EB02DCA641C"]
+			id: "45611BEB7AA6EE35"
+			tasks: [
+				{
+					id: "540759BA10FA9F5F"
+					item: "thermal:slime_mushroom_spores"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6742B4DCEC08A4A5"
+					item: { Count: 2, id: "minecraft:slime_ball" }
+					type: "item"
+				}
+			]
+			title: "Slimy Spores"
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["22CD4EB02DCA641C"]
+			id: "21630768049C21DF"
+			tasks: [
+				{
+					id: "2B2E2F53BD35F729"
+					item: "thermal:glowstone_mushroom_spores"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6E963A30C867B1EA"
+					item: { Count: 2, id: "minecraft:glowstone_dust" }
+					type: "item"
+				}
+			]
+			title: "Glowy Spore"
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"2AE6906490BFED97"
+				"4BC4C559C283C2E9"
+			]
+			icon: "immersiveengineering:coke_oven"
+			id: "732659A9B3020CE9"
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "28F659B1ECC5D1BF"
+					item: {
+						Count: 1
+						id: "immersiveengineering:hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					icon: "immersiveengineering:coke_oven"
+					id: "07D690D3222BE7CF"
+					observe_type: 0
+					timer: 0L
+					title: "Coke Oven"
+					to_observe: "immersiveengineering:coke_oven"
+					type: "observation"
+				}
+			]
+			title: "A Bigger Kiln"
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"4CACC68E1E563585"
+				"0A72375CDFB517C9"
+				"5B9432192A1851E2"
+				"16EAAC269BDE0A01"
+			]
+			id: "2AE6906490BFED97"
+			tasks: [{
+				id: "3ECCD71235620C6E"
+				item: "immersiveengineering:cokebrick"
+				type: "item"
+			}]
+			title: "Cool Bricks"
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3468DFA219CCECFE"]
+			icon: "createcasing:copper_press"
+			id: "63C662EB249DC6F4"
+			tasks: [
+				{
+					id: "6F2D9C9377D94668"
+					item: "createcasing:copper_press"
+					type: "item"
+				}
+				{
+					id: "5A30B59E1DB19E1B"
+					item: "createcasing:copper_depot"
+					type: "item"
+				}
+			]
+			title: "Copper Age!!"
+			x: -2.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"726EB7A0F9023F47"
+				"4CACC68E1E563585"
+			]
+			id: "4227D8D56472A626"
+			tasks: [
+				{
+					id: "710D599D090E5679"
+					item: "createlowheated:basic_burner"
+					type: "item"
+				}
+				{
+					id: "27A8211C7D149E49"
+					item: "create:basin"
+					type: "item"
+				}
+			]
+			title: "Better Copper"
+			x: -4.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["0A72375CDFB517C9"]
+			icon: "botania:livingwood"
+			id: "4BC4C559C283C2E9"
+			tasks: [
+				{
+					count: 8L
+					id: "313C2B4F05F4E815"
+					item: "botania:livingwood"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "581547FD508FDEF0"
+					item: "ouro:plywood"
+					type: "item"
+				}
+			]
+			title: "Wood... But Alive?"
+			x: 2.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"2643E8F7B0D2711B"
+				"5B9432192A1851E2"
+			]
+			icon: "botania:livingrock"
+			id: "0A72375CDFB517C9"
+			tasks: [
+				{
+					count: 8L
+					id: "2C2DD84A10984106"
+					item: "botania:livingrock"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "3029899C720D3F84"
+					item: { Count: 8, id: "supplementaries:ash_bricks" }
+					type: "item"
+				}
+			]
+			title: "Rocks.. But Alive?"
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"63C662EB249DC6F4"
+				"4227D8D56472A626"
+			]
+			id: "17CD20C90ADA3C32"
+			tasks: [{
+				id: "77939056D38AFD05"
+				item: "minecraft:copper_ingot"
+				type: "item"
+			}]
+			title: "Better Copper (For Real)"
+			x: -4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"0A72375CDFB517C9"
+				"4BC4C559C283C2E9"
+			]
+			icon: "botania:mana_pool"
+			id: "25D02CE645C1B814"
+			tasks: [
+				{
+					id: "33CE0D9C80E0CA92"
+					item: "botania:mana_pool"
+					type: "item"
+				}
+				{
+					id: "0F19AB7FDA213EFC"
+					item: "botania:livingwood_planks"
+					type: "item"
+				}
+			]
+			title: "Plant Magic"
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"732659A9B3020CE9"
+				"26110BD3A57A8B91"
+			]
+			id: "6B41F7EE66779725"
+			subtitle: "Again.. Ew..."
+			tasks: [{
+				count: 8L
+				id: "1A759CB3306AF776"
+				item: "immersiveengineering:treated_wood_horizontal"
+				type: "item"
+			}]
+			title: "Oily Planks"
+			x: 2.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["63C662EB249DC6F4"]
+			id: "0BECD32451BA2A59"
+			tasks: [{
+				id: "469D09CBB45754A8"
+				item: "create:copper_sheet"
+				type: "item"
+			}]
+			title: "Flat Copper"
+			x: -2.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["732659A9B3020CE9"]
+			id: "04F756F7691A4A62"
+			tasks: [{
+				id: "47CA19BED43D834B"
+				item: "thermal:coal_coke"
+				type: "item"
+			}]
+			title: "Coal But Better"
+			x: -3.5d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"0BECD32451BA2A59"
+				"6B41F7EE66779725"
+			]
+			icon: "createcasing:copper_deployer"
+			id: "521BB77438212470"
+			tasks: [
+				{
+					id: "5E22F6F2E2733452"
+					item: "create:brass_hand"
+					type: "item"
+				}
+				{
+					id: "2A4F149CEBFA1D3A"
+					item: "createcasing:copper_deployer"
+					type: "item"
+				}
+				{
+					icon: "create:copper_casing"
+					id: "10BB0FDB35640FEA"
+					observe_type: 0
+					timer: 0L
+					title: "Copper Casing"
+					to_observe: "create:copper_casing"
+					type: "observation"
+				}
+			]
+			title: "The Thingamabobber™"
+			x: 0.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["68938C107BC845C2"]
+			id: "5B9432192A1851E2"
+			tasks: [{
+				id: "607A7BE98CD42748"
+				item: "ouro:ash_pile"
+				type: "item"
+			}]
+			title: "Even Bigger Ash"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"726EB7A0F9023F47"
+				"63C662EB249DC6F4"
+			]
+			id: "16EAAC269BDE0A01"
+			tasks: [{
+				id: "141EA4513FBEC752"
+				item: "ouro:ash_alloy_sheet"
+				type: "item"
+			}]
+			title: "+Bonked"
+			x: -1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["478BA75BAB329EE2"]
+			icon: "supplementaries:ash"
+			id: "2A6FF6424C66A383"
+			tasks: [{
+				id: "7501BAF5F0970779"
+				title: "Better Ash"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"521BB77438212470"
+				"6B41F7EE66779725"
+				"427DC12CCE4A6238"
+			]
+			id: "37F972147C9ECD78"
+			tasks: [{
+				count: 2L
+				id: "2D2F38C797D39840"
+				item: "create:crushing_wheel"
+				type: "item"
+			}]
+			title: "Better, Bigger Millstone"
+			x: 0.0d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"3E60685675A7D09A"
+				"21B03910A6BF9D1C"
+			]
+			icon: "tconstruct:seared_brick"
+			id: "7C37208E8093DC6F"
+			tasks: [
+				{
+					id: "3A724170B6A5A763"
+					item: "ouro:seared_mixture"
+					type: "item"
+				}
+				{
+					id: "1B9AE06A0BDE14C9"
+					item: "tconstruct:seared_brick"
+					type: "item"
+				}
+			]
+			title: "Pre-Seared Bricks"
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			dependencies: [
+				"04F756F7691A4A62"
+				"37F972147C9ECD78"
+			]
+			id: "3E60685675A7D09A"
+			tasks: [{
+				id: "7379C8B3B772ECD7"
+				item: "gtceu:coke_dust"
+				type: "item"
+			}]
+			title: "Dusty Coal, But Still Better"
+			x: -2.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["6B41F7EE66779725"]
+			id: "21B03910A6BF9D1C"
+			tasks: [{
+				id: "75CC6338BE6F93EE"
+				item: "botania:glimmering_livingwood"
+				type: "item"
+			}]
+			title: "Better Alive Wood"
+			x: 2.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["7C37208E8093DC6F"]
+			id: "0ABF39006D5346DA"
+			tasks: [{
+				id: "61BF81D6B5432464"
+				item: "tconstruct:seared_bricks"
+				type: "item"
+			}]
+			title: "Full Seared Bricks!"
+			x: 0.0d
+			y: 18.5d
+		}
+		{
+			dependencies: [
+				"0ABF39006D5346DA"
+				"6CEA479A16AB1392"
+			]
+			icon: "tconstruct:smeltery_controller"
+			id: "6E412CCE5AAD54B5"
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "52DE48539B647C06"
+					item: "tconstruct:smeltery_controller"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "227845CED70F801F"
+					item: { Count: 2, id: "tconstruct:seared_drain" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6E779D1EB98F2240"
+					item: { Count: 2, id: "tconstruct:seared_fuel_tank" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "59533B65335E0BCB"
+					item: { Count: 4, id: "tconstruct:seared_faucet" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1FF49A77C86CA125"
+					item: { Count: 2, id: "tconstruct:seared_basin" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "19C54B1CFC13AE65"
+					item: { Count: 2, id: "tconstruct:seared_table" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "65DF4DB1038BD5E3"
+					item: { Count: 16, id: "tconstruct:seared_bricks" }
+					type: "item"
+				}
+			]
+			title: "Your Gateway To Actual Metal"
+			x: 0.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["726EB7A0F9023F47"]
+			id: "3468DFA219CCECFE"
+			tasks: [{
+				id: "2C17D440EA615EB1"
+				item: "create:andesite_alloy_block"
+				type: "item"
+			}]
+			title: "Big Ash Metal Block!"
+			x: -2.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["37F972147C9ECD78"]
+			id: "5159BFFC8CCBDFB0"
+			tasks: [
+				{
+					id: "3DFBB451B79C8141"
+					item: "minecraft:gravel"
+					type: "item"
+				}
+				{
+					id: "1823666B673D4B3C"
+					item: "minecraft:sand"
+					type: "item"
+				}
+			]
+			title: "Crushy Crushy"
+			x: 2.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["5159BFFC8CCBDFB0"]
+			id: "6CEA479A16AB1392"
+			tasks: [{
+				count: 2L
+				id: "6E51C5E37601527D"
+				item: "minecraft:glass"
+				type: "item"
+			}]
+			title: "Glass Stuff"
+			x: 2.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["4BC4C559C283C2E9"]
+			icon: "create:spout"
+			id: "26110BD3A57A8B91"
+			subtitle: "Ew..."
+			tasks: [
+				{
+					id: "7B0798ED8A086CDF"
+					item: "create:spout"
+					type: "item"
+				}
+				{
+					id: "3D02CBBC9BBBA118"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					id: "281E945126132FEA"
+					item: "createcasing:oak_cogwheel"
+					type: "item"
+				}
+				{
+					id: "3389128752468D04"
+					item: "create:mechanical_pump"
+					type: "item"
+				}
+				{
+					id: "20EA2AF602AED03B"
+					item: "create:item_drain"
+					type: "item"
+				}
+			]
+			title: "Fluid Spewer"
+			x: 1.9880952380952408d
+			y: 10.226190476190474d
+		}
+		{
+			dependencies: ["45611BEB7AA6EE35"]
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					Parent: {
+						maps: [I; ]
+					}
+				}
+				id: "map_atlases:atlas"
+				tag: { }
+			}
+			id: "72EC345C54B6087E"
+			tasks: [
+				{
+					id: "4FEF7D7AD23C29EF"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								maps: [I; ]
+							}
+						}
+						id: "map_atlases:atlas"
+					}
+					type: "item"
+				}
+				{
+					id: "24CB7D5EB39EE0C0"
+					item: "minecraft:map"
+					type: "item"
+				}
+			]
+			title: "Minimap But Worse"
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7EEC069EE34EB4E5"]
+			id: "6B571507B7104C60"
+			tasks: [{
+				id: "7AB5A941EF4DC365"
+				item: "havencobblegens:wooden_cobble_gen"
+				type: "item"
+			}]
+			title: "1-Block Cobblestone Maker"
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["521BB77438212470"]
+			icon: "create_new_age:basic_motor"
+			id: "427DC12CCE4A6238"
+			tasks: [
+				{
+					id: "78F3CDD82A081D84"
+					item: "thermal:dynamo_stirling"
+					type: "item"
+				}
+				{
+					id: "0C824655FAA0B15C"
+					item: "create_new_age:basic_motor"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "4C00062FB3231C07"
+					item: { Count: 3, id: "createcasing:copper_gearbox" }
+					type: "item"
+				}
+				{
+					id: "130BF2482610DED9"
+					item: "create:shaft"
+					type: "item"
+				}
+			]
+			title: "Early Game Energy!?!?"
+			x: -1.5d
+			y: 13.5d
+		}
+	]
+	title: "Chapter 2"
+}

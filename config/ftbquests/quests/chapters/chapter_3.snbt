@@ -1,0 +1,1438 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_3"
+	group: "2DA2F4F4985FC2B1"
+	icon: "tconstruct:smeltery_controller"
+	id: "61B1D8070064089A"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6E412CCE5AAD54B5"]
+			id: "1823A7F72EA28406"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "18BB8C7CD201B5ED"
+				item: "tconstruct:smeltery_controller"
+				type: "item"
+			}]
+			title: "Smelting But Fluids"
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"7126C6995D5AA312"
+				"27897DD0FE37C746"
+				"1B9E05CAB250470B"
+			]
+			id: "7A8DD119DCC07519"
+			tasks: [
+				{
+					id: "66331AA0C9756BB7"
+					item: "immersiveengineering:light_engineering"
+					type: "item"
+				}
+				{
+					id: "3B425D9C74145D74"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+			]
+			title: "Proper Machine Blocks"
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"52C76BE31BED5677"
+				"46D3D73BE1090D55"
+			]
+			id: "7126C6995D5AA312"
+			tasks: [
+				{
+					disable_toast: true
+					id: "45F0A540E188DC25"
+					item: "kubejs:incomplete_component_electronic"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0F948DBE7C41B36C"
+					item: "immersiveengineering:component_electronic"
+					type: "item"
+				}
+			]
+			title: "A New Age!"
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1E1C84F6797A5D62"]
+			id: "1DF7D9724C05FA9A"
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "16FCD1C82C14A661"
+				type: "dimension"
+			}]
+			x: 5.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"3C0D2D2AB978CC8D"
+				"3324B103F49D08EC"
+			]
+			id: "48C4EF96D5837470"
+			tasks: [{
+				id: "507D90B0D7D5D825"
+				item: "eidolon:soul_shard"
+				type: "item"
+			}]
+			title: "Souls! in Gems?"
+			x: -2.540816326530617d
+			y: 0.8418367346938851d
+		}
+		{
+			dependencies: ["48C4EF96D5837470"]
+			id: "70979D1D19290C55"
+			subtitle: "Botania Progression La La La"
+			tasks: [{
+				id: "5CCB2E4A7131D63C"
+				item: "botania:runic_altar"
+				type: "item"
+			}]
+			title: "Altar of Flowers!"
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"05CAE33A11712F11"
+				"6D63BFADA7D37ED4"
+			]
+			id: "4D35D41564C9CF9B"
+			subtitle: "this thing doesnt dig :["
+			tasks: [{
+				id: "302D9DAD162F0881"
+				item: "thermal:device_rock_gen"
+				type: "item"
+			}]
+			title: "Diggy Diggy Ho- Oh Wait"
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6E40F21DD3F3C577"
+				"7A8DD119DCC07519"
+			]
+			description: ["when scrubbing sculk, be very very careful to not scrub the spawner too, you can stop the scrubbing process by mining the scrubber, so even with 1 block of sculk you still have infinite sculk to scrub!"]
+			id: "191EF8F2BB37B6EA"
+			tasks: [{
+				id: "5FDF45D8190F7D2A"
+				item: "kubejs:sculk_scrubber"
+				type: "item"
+			}]
+			title: "A Bit of Clean-up"
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6ACBA2589C25A3B2"]
+			id: "7258B6041DDFCCA7"
+			subtitle: "Poor Souls"
+			tasks: [
+				{
+					id: "2ED0247E1E10FD76"
+					item: "kubejs:empty_fuse"
+					type: "item"
+				}
+				{
+					id: "2816D6A591F7AF47"
+					item: "kubejs:soul_fuse"
+					type: "item"
+				}
+			]
+			title: "Trapping Souls In Fuses"
+			x: -2.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["70979D1D19290C55"]
+			id: "29B81666B5819746"
+			tasks: [{
+				id: "487AF3446EF4CFE9"
+				item: "brewinandchewin:keg"
+				type: "item"
+			}]
+			title: "Fermenting Barrel"
+			x: -5.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"4DD5B8098B556012"
+				"0B58277C285C4F00"
+			]
+			id: "6ACBA2589C25A3B2"
+			subtitle: "im a pretty princess!"
+			tasks: [{
+				id: "0FAE1F62DB3F8F80"
+				item: {
+					Count: 1
+					id: "eidolon:soulfire_wand"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Magic Wand!"
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["29F3740A0EF86100"]
+			id: "2A1493C5CF069729"
+			subtitle: "*Legally Distinct Mario Refrence*"
+			tasks: [{
+				id: "111854F3B7FA7E22"
+				item: "botania:endoflame"
+				type: "item"
+			}]
+			title: "Fire Flower"
+			x: -3.785714285714292d
+			y: 0.7806122448979593d
+		}
+		{
+			dependencies: ["444670937A3975DB"]
+			id: "6A1630B5744A529B"
+			subtitle: "RAY OF PURIFICATION!!"
+			tasks: [{
+				id: "7856E3DBF92A280F"
+				item: "botania:mana_spreader"
+				type: "item"
+			}]
+			title: "Mana Lasers!"
+			x: -6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6A1630B5744A529B"]
+			id: "57499FDC6191871A"
+			tasks: [{
+				id: "73ADF9EA407E7760"
+				item: "botania:mana_distributor"
+				type: "item"
+			}]
+			title: "Splitting..... Magic??"
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"70979D1D19290C55"
+				"2A1493C5CF069729"
+				"2595D2E3BE495F4C"
+			]
+			id: "3131ED8D4475F332"
+			tasks: [
+				{
+					id: "2CD8C851FC6B4D27"
+					item: "botania:entropinnyum"
+					type: "item"
+				}
+				{
+					id: "465FA17E1B6E08D0"
+					item: "botania:rune_fire"
+					type: "item"
+				}
+				{
+					id: "0F63C3FF58B6D63D"
+					item: "botania:rune_wrath"
+					type: "item"
+				}
+			]
+			title: "BoomFlower"
+			x: -4.928571428571438d
+			y: 1.0663265306122511d
+		}
+		{
+			dependencies: ["29F3740A0EF86100"]
+			icon: "ae2:tiny_tnt"
+			id: "1001818C7C5D1DB9"
+			subtitle: "i am small.."
+			tasks: [{
+				id: "230463484C3B8CEA"
+				item: "ae2:tiny_tnt"
+				type: "item"
+			}]
+			title: "I Can Deny It No Longer...!"
+			x: -3.602040816326536d
+			y: -0.3010204081632608d
+		}
+		{
+			dependencies: ["4D35D41564C9CF9B"]
+			icon: "kubejs:fluorescent_tube"
+			id: "27897DD0FE37C746"
+			tasks: [
+				{
+					id: "5ABDA528F9B67510"
+					item: "kubejs:fluorescent_tube"
+					type: "item"
+				}
+				{
+					id: "396B25E80B47CABF"
+					item: "actuallyadditions:lamp_yellow"
+					type: "item"
+				}
+			]
+			title: "Peaceful Vandalism"
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"195F8C1BB30AD179"
+				"39FC0F2E6B39A6A5"
+				"29B81666B5819746"
+			]
+			id: "7FCC389C5AE8A69A"
+			subtitle: "FOR KARL"
+			tasks: [{
+				id: "1B57DBF9A4B9F228"
+				item: {
+					Count: 1
+					id: "endrem:nether_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "ROCK AND STONE BROTHA"
+			x: -3.5d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"191EF8F2BB37B6EA"
+				"137B58191AD4AB40"
+				"43FFA017771C863E"
+			]
+			id: "476C751856F471CF"
+			subtitle: "Scrub Scrub Scrub"
+			tasks: [
+				{
+					id: "52D6A55222DCCA48"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+				{
+					id: "1713BD099F7D6F73"
+					item: "kubejs:sculked_sculk_scrubber"
+					type: "item"
+				}
+			]
+			title: "Its Dirty Now..."
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["476C751856F471CF"]
+			id: "0C91D73BC7C8F927"
+			tasks: [{
+				id: "538AD33A7623BF77"
+				item: "thermal:device_collector"
+				type: "item"
+			}]
+			title: "This Sucks..."
+			x: 1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"1F4FB6DCB9699C5B"
+				"231997D198A7E760"
+			]
+			id: "05CAE33A11712F11"
+			tasks: [
+				{
+					id: "53A5A43BA1982B08"
+					item: "kubejs:half_frame_bottom"
+					type: "item"
+				}
+				{
+					id: "4611DE44F1A9E4FC"
+					item: "kubejs:half_frame_top"
+					type: "item"
+				}
+				{
+					id: "12F46D90F57060C9"
+					item: "thermal:machine_frame"
+					type: "item"
+				}
+			]
+			title: "Weird Framey Thing"
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["05CAE33A11712F11"]
+			id: "2D0B081305200DB7"
+			tasks: [{
+				id: "53C3F2B73CF23843"
+				item: "thermal:machine_pulverizer"
+				type: "item"
+			}]
+			title: "Crushing Mechanically"
+			x: -1.683673469387763d
+			y: -1.4642857142857153d
+		}
+		{
+			dependencies: ["05CAE33A11712F11"]
+			icon: "thermal:machine_sawmill"
+			id: "511441CD50219D62"
+			tasks: [
+				{
+					id: "00806FE18F90049B"
+					item: "thermal:machine_sawmill"
+					type: "item"
+				}
+				{
+					id: "6367584D94D3CE99"
+					item: "thermal:saw_blade"
+					type: "item"
+				}
+			]
+			title: "Sawing Mechanically"
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1DF7D9724C05FA9A"]
+			id: "52C76BE31BED5677"
+			tasks: [
+				{
+					id: "6B2119017973A15B"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "6F7C29FFF1EE1E4D"
+					item: "actuallyadditions:black_quartz"
+					type: "item"
+				}
+			]
+			title: "The Yin and Yang"
+			x: 5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7A5FB28E5DEC3AD9"]
+			id: "6E40F21DD3F3C577"
+			tasks: [
+				{
+					id: "30A17AC73149799E"
+					item: "ouro:incomplete_copper_mechanism"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5BFB09FDBDE941F5"
+					item: "ouro:copper_mechanism"
+					type: "item"
+				}
+			]
+			title: "Precision Mechanism but Copper?"
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7A8DD119DCC07519"]
+			id: "7F9F618A5C7D8B35"
+			tasks: [
+				{
+					id: "7BA0EC355CCA905F"
+					item: "ae2:chest"
+					type: "item"
+				}
+				{
+					id: "2B3536B563B5257C"
+					item: "ae2:energy_acceptor"
+					type: "item"
+				}
+			]
+			title: "Basic AE2"
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"7F9F618A5C7D8B35"
+				"4D4616A2D1FC1FFA"
+			]
+			id: "2E1D50966C30E6DE"
+			subtitle: "20%? or 60%?"
+			tasks: [{
+				id: "6D1EA16AA2C01B9D"
+				item: "ae2:crafting_terminal"
+				type: "item"
+			}]
+			title: "One More Thing"
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["05CAE33A11712F11"]
+			id: "3C0D2D2AB978CC8D"
+			subtitle: "How are crystals even made?"
+			tasks: [{
+				id: "3F12BD6D71B176D8"
+				item: "thermal:machine_crystallizer"
+				type: "item"
+			}]
+			title: "Freezing? Mechanically"
+			x: -0.6836734693877631d
+			y: -1.4642857142857153d
+		}
+		{
+			dependencies: ["4D35D41564C9CF9B"]
+			id: "1B9E05CAB250470B"
+			subtitle: "Horse..."
+			tasks: [
+				{
+					id: "0D748F0CD2F93818"
+					item: "thermal:rubber"
+					type: "item"
+				}
+				{
+					id: "3AFD1B7E71F76926"
+					item: "thermal:cured_rubber"
+					type: "item"
+				}
+			]
+			title: "Better Binding!"
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3C0D2D2AB978CC8D"]
+			id: "7A5FB28E5DEC3AD9"
+			tasks: [{
+				id: "36F4D8C0F29AD69F"
+				item: "create:electron_tube"
+				type: "item"
+			}]
+			title: "Cheaper Machine Tubes"
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["29B81666B5819746"]
+			id: "660EBCB0319C56ED"
+			subtitle: "no, no skyfactory"
+			tasks: [{
+				id: "3E73326205681E50"
+				item: "minecraft:dirt"
+				type: "item"
+			}]
+			title: "Skyfactory?"
+			x: -5.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["29B81666B5819746"]
+			id: "64851C914DC5E2E4"
+			subtitle: "Me Love Lead, It Good Taste"
+			tasks: [
+				{
+					id: "10514274A887219D"
+					item: "thermal:lead_dust"
+					type: "item"
+				}
+				{
+					id: "0FB98BEDE38C81D4"
+					item: "thermal:lead_ingot"
+					type: "item"
+				}
+			]
+			title: "Renewable Lead!"
+			x: -6.4430272108843525d
+			y: 3.8146258503401427d
+		}
+		{
+			dependencies: [
+				"6330707CA58C3912"
+				"431C2E86E3259742"
+				"1041DAC8E7544F6A"
+				"7258B6041DDFCCA7"
+				"7A8DD119DCC07519"
+				"1F60A540C4C78956"
+			]
+			id: "6A576D087E5B712F"
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "0531015FDD662EE4"
+					item: "kubejs:heavy_engineering_empty"
+					type: "item"
+				}
+				{
+					id: "2EA8ACB3EA02EEB1"
+					item: "immersiveengineering:heavy_engineering"
+					type: "item"
+				}
+			]
+			title: "Better Machine Block!"
+			x: 3.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["28EC56A1D5968127"]
+			id: "393E39A56D30D7D9"
+			subtitle: "A Copper Processor? In MY Pack?"
+			tasks: [
+				{
+					id: "3C4093E9DDF31543"
+					item: "ouro:conductive_processor"
+					type: "item"
+				}
+				{
+					id: "4B412057E747CC5C"
+					item: "ouro:conductive_circuit"
+					type: "item"
+				}
+			]
+			title: "Conductive Circuits!"
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1823A7F72EA28406"]
+			id: "5A83D9D563409C3C"
+			tasks: [{
+				id: "7E9D82306418A329"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			title: "Lame and Lumpy Metal"
+			x: 0.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1823A7F72EA28406"]
+			id: "46D3D73BE1090D55"
+			tasks: [{
+				id: "222EC909956C3A97"
+				item: "minecraft:gold_ingot"
+				type: "item"
+			}]
+			title: "My Precious"
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1823A7F72EA28406"]
+			id: "1F4FB6DCB9699C5B"
+			tasks: [{
+				id: "64C717731D4233D0"
+				item: "thermal:lead_ingot"
+				type: "item"
+			}]
+			title: "MMMHHHH YUM"
+			x: -2.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1823A7F72EA28406"]
+			id: "742FE65A2BDBAF75"
+			tasks: [{
+				id: "184617AD89F1E5A6"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			title: "Oooh Shiny!"
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1823A7F72EA28406"]
+			id: "231997D198A7E760"
+			tasks: [{
+				id: "315F7FA8403A4376"
+				item: "thermal:silver_ingot"
+				type: "item"
+			}]
+			title: "Less Precious, More Mystical"
+			x: -1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["39FC0F2E6B39A6A5"]
+			id: "3C8F5CA47A8EBFE5"
+			subtitle: "Ew.... Disgusting"
+			tasks: [
+				{
+					id: "1A7C698B057766D4"
+					item: "gtceu:sculk_dust"
+					type: "item"
+				}
+				{
+					id: "1F9990850E5BC95A"
+					item: "create:wheat_flour"
+					type: "item"
+				}
+				{
+					id: "75577CCC92DFAF41"
+					item: "create_deep_dark:sculk_flour"
+					type: "item"
+				}
+			]
+			title: "Sculky... Flour..."
+			x: -4.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["660EBCB0319C56ED"]
+			id: "39FC0F2E6B39A6A5"
+			tasks: [
+				{
+					id: "2A4931287375F108"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+				{
+					id: "0E6090CE6E61A511"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+			]
+			title: "Bread Time?"
+			x: -4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["39FC0F2E6B39A6A5"]
+			id: "6ABC7C8F0A2ADBBA"
+			tasks: [{
+				id: "5DBE319D04C16B49"
+				item: "miners_delight:insect_wrap"
+				type: "item"
+			}]
+			title: "Nah Just Wraps"
+			x: -5.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["03B062506CA1DC89"]
+			icon: "exdeorum:sculk_core"
+			id: "431C2E86E3259742"
+			subtitle: "its warm... Gross"
+			tasks: [
+				{
+					id: "464CC8A7A47AE15F"
+					item: "exdeorum:sculk_core"
+					type: "item"
+				}
+				{
+					icon: "kubejs:empty_spawner"
+					id: "05A5E2ABBEF8C6C6"
+					observe_type: 0
+					timer: 0L
+					title: "Empty Spawner"
+					to_observe: "kubejs:empty_spawner"
+					type: "observation"
+				}
+			]
+			title: "Eye of The Spawner"
+			x: -2.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["195F8C1BB30AD179"]
+			id: "6330707CA58C3912"
+			tasks: [
+				{
+					id: "0E4C375D690AC63E"
+					item: "kubejs:hot_steel"
+					type: "item"
+				}
+				{
+					id: "0017B85289F97CD7"
+					item: "immersiveengineering:ingot_steel"
+					type: "item"
+				}
+			]
+			title: "Yay Steel!"
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["195F8C1BB30AD179"]
+			id: "1041DAC8E7544F6A"
+			tasks: [
+				{
+					id: "0CB844D347572093"
+					item: "kubejs:cracked_steel"
+					type: "item"
+				}
+				{
+					id: "7EE12662FCA7B544"
+					item: "immersiveengineering:stick_steel"
+					type: "item"
+				}
+			]
+			title: "Whoops"
+			x: -0.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1041DAC8E7544F6A"]
+			id: "03B062506CA1DC89"
+			tasks: [{
+				id: "7109C74BC1547917"
+				item: "kubejs:crowbar"
+				type: "item"
+			}]
+			title: "The Best Tool"
+			x: -1.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["03B062506CA1DC89"]
+			description: [
+				"Right Clicking a Grate with a crowbar opens up the tunnel into the poolrooms!"
+				"{@pagebreak}"
+				"sadly, as of currently, i havent made any progress with poolrooms, expect a sub chapter about it in Alpha-2"
+				""
+				"when i make Chapter 4, 5 and i think 3b so you can do all that stuff when its time comes, i recommend not opening these"
+				"as the function of them is different to how you'd expect it to function, ANY lower area counts, even stairs or a pit."
+				"so be careful if you open a poolrooms entrance, the exit is still there. BUT i removed most Sculked rooms, not all of them"
+				"but only a couple"
+			]
+			id: "51F5DDC0C6548C14"
+			subtitle: "Im On My Wayyyy"
+			tasks: [{
+				icon: "kubejs:drain"
+				id: "1B66527EC5B35283"
+				observe_type: 0
+				timer: 0L
+				title: "Drain"
+				to_observe: "kubejs:drain_breakable"
+				type: "observation"
+			}]
+			title: "Vacation Time!"
+			x: -2.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"393E39A56D30D7D9"
+				"4CC314A4437C9BCA"
+			]
+			id: "1DA63B5AE261AB30"
+			tasks: [
+				{
+					id: "5E1095DCDDAB1664"
+					item: "ae2:storage_bus"
+					type: "item"
+				}
+				{
+					id: "6F255F89ED71C8E6"
+					item: "create:item_vault"
+					type: "item"
+				}
+			]
+			title: "AE2 Extras!"
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"393E39A56D30D7D9"
+				"7F9F618A5C7D8B35"
+			]
+			id: "4CC314A4437C9BCA"
+			subtitle: "Thats as far as AE2 goes rn"
+			tasks: [{
+				id: "1C39EBA51E646400"
+				item: "ae2:controller"
+				type: "item"
+			}]
+			title: "AE2 stuff :O"
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5A83D9D563409C3C"]
+			id: "6D63BFADA7D37ED4"
+			tasks: [{
+				id: "7DC2FA253F2CA165"
+				item: "thermal:drill_head"
+				type: "item"
+			}]
+			title: "Cool A Drill"
+			x: 1.097959183673467d
+			y: -3.2734693877550995d
+		}
+		{
+			dependencies: ["742FE65A2BDBAF75"]
+			id: "1E1C84F6797A5D62"
+			tasks: [{
+				id: "1CBD92965CB34285"
+				item: "minecraft:obsidian"
+				type: "item"
+			}]
+			title: "Sharper Glass"
+			x: 3.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6E40F21DD3F3C577"]
+			id: "28EC56A1D5968127"
+			tasks: [{
+				id: "159F619B044BC4E7"
+				item: "ae2:inscriber"
+				type: "item"
+			}]
+			title: "Chargy Thing"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1DF7D9724C05FA9A"]
+			id: "5F173965EA7A7E57"
+			tasks: [{
+				id: "29D5838B80671CA3"
+				item: "sophisticatedbackpacks:backpack"
+				type: "item"
+			}]
+			title: "A 2nd Inventory"
+			x: 5.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1DF7D9724C05FA9A"]
+			id: "78EE9D467E178736"
+			tasks: [{
+				id: "7E920215D9DBCD9D"
+				item: {
+					Count: 1
+					id: "endrem:lost_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Is That Thing Contagious?"
+			x: 7.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["511441CD50219D62"]
+			id: "6656F726905BAA8A"
+			tasks: [{
+				id: "2B4B13D5DDF3220A"
+				item: "mekanism:sawdust"
+				type: "item"
+			}]
+			title: "Dusty Wood"
+			x: -5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"3C8F5CA47A8EBFE5"
+				"431C2E86E3259742"
+			]
+			id: "469F68BD0FF1E002"
+			tasks: [{
+				id: "5B028CD0CE1A2D00"
+				item: "create_deep_dark:echo_ingot"
+				type: "item"
+			}]
+			title: "Sculky Steel"
+			x: -4.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["1DF7D9724C05FA9A"]
+			id: "13C3959FDFC30979"
+			tasks: [{
+				id: "2EEB1492F11E4F70"
+				item: "minecraft:netherrack"
+				type: "item"
+			}]
+			title: "Sweet Sweet Netherrack!"
+			x: 7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2D0B081305200DB7"]
+			id: "29F3740A0EF86100"
+			subtitle: "No... no blaze cakes :["
+			tasks: [{
+				id: "408FB704E65D5D16"
+				item: "create:cinder_flour"
+				type: "item"
+			}]
+			title: "Blaze Cakes?"
+			x: -2.41836734693878d
+			y: -0.13775510204081343d
+		}
+		{
+			dependencies: ["6656F726905BAA8A"]
+			id: "756316D7CDF44CD7"
+			tasks: [{
+				id: "63F8AC79E31D8C01"
+				item: {
+					Count: 1
+					id: "ceramicbucket:ceramic_bucket"
+					tag: {
+						Fluid: {
+							Amount: 1000
+							FluidName: "immersiveengineering:phenolic_resin"
+						}
+					}
+				}
+				type: "item"
+			}]
+			title: "Wood Juice"
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"6656F726905BAA8A"
+				"756316D7CDF44CD7"
+			]
+			id: "444670937A3975DB"
+			tasks: [{
+				id: "43E468D897B166C7"
+				item: "immersiveengineering:fiberboard"
+				type: "item"
+			}]
+			title: "Actual Planks.. Kinda"
+			x: -5.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6ACBA2589C25A3B2"]
+			id: "437E0CF6C81461A5"
+			tasks: [
+				{
+					id: "7D6FA3DB9FCE7ECC"
+					item: "minecraft:nether_brick"
+					type: "item"
+				}
+				{
+					id: "5C934FFB0E900496"
+					item: "minecraft:brick"
+					type: "item"
+				}
+			]
+			title: "Corrupting Bricks?"
+			x: -1.5858843537414913d
+			y: 4.362244897959187d
+		}
+		{
+			dependencies: [
+				"70979D1D19290C55"
+				"48C4EF96D5837470"
+			]
+			id: "4DD5B8098B556012"
+			tasks: [{
+				id: "4484B5A0A0BEBD4B"
+				item: "eidolon:lesser_soul_gem"
+				type: "item"
+			}]
+			title: "Souls in gems! BUT BIGGER!"
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1B9E05CAB250470B"]
+			icon: "ouro:plastic"
+			id: "4D4616A2D1FC1FFA"
+			subtitle: "That joke was horrible, i know..."
+			tasks: [
+				{
+					id: "0C3ED6A0E6B1EAD9"
+					item: "ouro:plastic"
+					type: "item"
+				}
+				{
+					id: "00F05971CB14806A"
+					item: {
+						Count: 1
+						id: "ceramicbucket:ceramic_bucket"
+						tag: {
+							Fluid: {
+								Amount: 1000
+								FluidName: "immersiveengineering:creosote"
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Fab-Plastic"
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["511441CD50219D62"]
+			id: "67F20D9651A3A8ED"
+			tasks: [
+				{
+					id: "70495702734688BA"
+					item: "immersiveengineering:stick_iron"
+					type: "item"
+				}
+				{
+					id: "351C2AADEEAA4EA6"
+					item: "ouro:copper_wire"
+					type: "item"
+				}
+			]
+			title: "Rods and Wires"
+			x: -4.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["431C2E86E3259742"]
+			description: [
+				"if you dont really like the empty spawners that are left behind, even though useful"
+				""
+				"you can break them by right clicking them with a putty knife!"
+			]
+			id: "0F24A784D279CE76"
+			tasks: [
+				{
+					id: "6F8A567417129DF6"
+					title: "Bye Bye Spawners!"
+					type: "checkmark"
+				}
+				{
+					id: "28CCCDA612353C31"
+					item: "kubejs:putty_knife"
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["05CAE33A11712F11"]
+			id: "05692FE4C662FAA1"
+			tasks: [{
+				id: "6D37B475CB022DFA"
+				item: "thermal:machine_crucible"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["05692FE4C662FAA1"]
+			id: "0083471448C5E124"
+			tasks: [{
+				id: "20943452D0FAD5D5"
+				item: {
+					Count: 1
+					id: "ceramicbucket:ceramic_bucket"
+					tag: {
+						Fluid: {
+							Amount: 1000
+							FluidName: "gtceu:redstone"
+						}
+					}
+				}
+				type: "item"
+			}]
+			title: "Melty Redstone"
+			x: -3.397959183673464d
+			y: -1.2806122448979593d
+		}
+		{
+			dependencies: ["4D35D41564C9CF9B"]
+			description: [
+				"so you want souls do you?"
+				"well i got just the thing for you!"
+				""
+				"you first need to deactivate a spawner, or... make it redstone controlled!"
+				""
+				"this will make it docile and ensure no pesky mobs will want to gnaw off your face when you make your soul farming setup"
+			]
+			id: "3324B103F49D08EC"
+			subtitle: "Souls!"
+			tasks: [{
+				id: "0236F568F2036181"
+				item: "create_creative:soul"
+				type: "item"
+			}]
+			title: "Budget Demon"
+			x: 0.683673469387756d
+			y: -1.275510204081641d
+		}
+		{
+			dependencies: ["70979D1D19290C55"]
+			id: "0B58277C285C4F00"
+			tasks: [{
+				id: "103508A1B2EA78C2"
+				item: "eidolon:arcane_gold_ingot"
+				type: "item"
+			}]
+			title: "Magic Gold"
+			x: -4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["29B81666B5819746"]
+			id: "11AAB4A0B43CF0A3"
+			tasks: [
+				{
+					id: "49AF2BC7B62DCCD4"
+					item: "brewinandchewin:heating_cask"
+					type: "item"
+				}
+				{
+					id: "6416599C33CC6583"
+					item: "brewinandchewin:ice_crate"
+					type: "item"
+				}
+			]
+			title: "Temperature Controls"
+			x: -6.154761904761905d
+			y: 2.547619047619044d
+		}
+		{
+			dependencies: ["7A8DD119DCC07519"]
+			id: "1F60A540C4C78956"
+			tasks: [{
+				id: "1843CCFE7D318CB5"
+				item: "thermal:machine_press"
+				type: "item"
+			}]
+			title: "Pressing Mechanically "
+			x: 5.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0083471448C5E124"]
+			id: "480729690F796BCB"
+			tasks: [{
+				id: "2A1EE823D970A3CF"
+				item: {
+					Count: 1
+					id: "ceramicbucket:ceramic_bucket"
+					tag: {
+						Fluid: {
+							Amount: 1000
+							FluidName: "gtceu:glowstone"
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: -4.724489795918366d
+			y: -0.4438775510203996d
+		}
+		{
+			dependencies: ["437E0CF6C81461A5"]
+			id: "195F8C1BB30AD179"
+			tasks: [{
+				id: "2D98E63D698865A2"
+				item: "enderio:alloy_smelter"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1DF7D9724C05FA9A"]
+			description: [
+				"Once you find a cage in the nether then you can make a nice farm"
+				"for food ofcourse"
+			]
+			id: "1352E2D1049164D8"
+			tasks: [{
+				id: "4691C695110B2676"
+				item: "supplementaries:cage"
+				type: "item"
+			}]
+			title: "Infinite Food!!"
+			x: 4.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5DC6CDE8A6B3A124"]
+			id: "137B58191AD4AB40"
+			tasks: [
+				{
+					id: "2273A89E76DDA45F"
+					item: "gtceu:lv_arc_furnace"
+					type: "item"
+				}
+				{
+					id: "73CB9F7C3DC85CFA"
+					item: "gtceu:lv_combustion"
+					type: "item"
+				}
+			]
+			title: "More GTCEU!!!"
+			x: -0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5A83D9D563409C3C"]
+			id: "5DC6CDE8A6B3A124"
+			tasks: [{
+				id: "7E610BFF521ABEFE"
+				item: "gtceu:wrought_iron_ingot"
+				type: "item"
+			}]
+			title: "Burnt Lame and Lumpy Metal"
+			x: -1.0816326530612344d
+			y: 1.9132653061224545d
+		}
+		{
+			dependencies: ["3C0D2D2AB978CC8D"]
+			hide_dependency_lines: true
+			id: "43FFA017771C863E"
+			tasks: [
+				{
+					id: "5518CCEE14643168"
+					item: "mekanism:oxygen_bucket"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "08E9F9D68D879A9E"
+					item: { Count: 10, id: "minecraft:flint" }
+					type: "item"
+				}
+			]
+			title: "FRESH AIR!!!"
+			x: -0.15901360544216914d
+			y: 2.5d
+		}
+		{
+			dependencies: ["191EF8F2BB37B6EA"]
+			description: [
+				"When attempting to scrub the sculked areas, without a crowbar it is best to use a redstone comparator on the spawner"
+				""
+				"this will make it exclusively redstone activated, ensuring that you neturalize the spawners effects"
+				"and this works because i removed the constraint of placing blocks on sculk"
+			]
+			icon: "minecraft:comparator"
+			id: "1B4961764735441C"
+			tasks: [{
+				id: "54B47D906A4EF3D7"
+				title: "Quick Tip!"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5DC6CDE8A6B3A124"]
+			id: "64FEA62A111E17CD"
+			tasks: [{
+				id: "2FC9E7CC978EBAFD"
+				item: "gtceu:lv_assembler"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6A1630B5744A529B"]
+			id: "2595D2E3BE495F4C"
+			tasks: [{
+				id: "7BF53B710B0FD4FC"
+				item: "botania:rune_mana"
+				type: "item"
+			}]
+			title: "Magic Rocks²"
+			x: -6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6A576D087E5B712F"]
+			description: [
+				"Congratulations!"
+				"You beat Version Alpha-1 of my modpack!"
+				""
+				"Good Job!"
+				""
+				"I dont wanna blab on for too long, since im gonna get to work on chapter 4 almost immediately."
+				"But dont let all youve done be in vain!"
+				"Update the pack soon so you can experience all the cool things ill be doing!"
+				""
+				"Including the following!"
+				""
+				"- Balance Changes"
+				"- Quest Changes"
+				"- Recipe Changes"
+				"- New Rooms"
+				"- New Dimensions"
+				""
+				""
+				"(dont count on me adding that last thing tho, idk if i can figure out how)"
+				"{@pagebreak}"
+				""
+				"Also!"
+				""
+				"Keep in mind that this is only the alpha of the pack, so most items, like the copper wire and heavy engineering block are dead ends"
+				""
+				"i only made it here as a.. well a deadline minimum, while your reading this im either sleeping or coding all night to make chapter 4"
+				""
+				"your free to do whatever the hell you want, hop off, continue playing, do something else. its all your to do now"
+				"anyways, good luck in your future endeavors!"
+			]
+			icon: "extendedcrafting:flux_star"
+			id: "0419D9DD176580B4"
+			tasks: [{
+				id: "3938F9C9E9D07DB8"
+				title: "Keep In Mind"
+				type: "checkmark"
+			}]
+			title: "Congrats!"
+			x: 3.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["0419D9DD176580B4"]
+			id: "545CCF18C4C04B8A"
+			invisible: true
+			subtitle: "Chapter 4 Leak Real???"
+			tasks: [{
+				id: "3469773069427359"
+				item: "create_creative:soul_infused_ingot"
+				type: "item"
+			}]
+			title: "Whats This...?"
+			x: 3.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["5DC6CDE8A6B3A124"]
+			id: "71120C67B42848C9"
+			tasks: [{
+				id: "59266FCFC94C6B22"
+				item: "gtceu:lv_mixer"
+				type: "item"
+			}]
+			x: -2.109693877551017d
+			y: 2.243197278911566d
+		}
+	]
+	title: "Chapter 3"
+}

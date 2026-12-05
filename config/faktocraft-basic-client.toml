@@ -1,0 +1,6 @@
+
+[visual]
+	#Draw the small legs that hold pipes and cables against nearby blocks.
+	#Purely cosmetic: it changes nothing about how they work.
+	showPipeSupports = true
+

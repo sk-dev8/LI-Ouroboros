@@ -1,0 +1,24 @@
+// Compost colors for quantum_creativity. You may add your own colors, change existing ones, or remove colors that aren't needed.
+aquatic_trinket, #4a9ee1
+blank_smithing_template, #8c9ea0
+bottle_o_energy, #cfff9e
+crystallized_experience, #20ff44
+damaged_aquatic_trinket, #204062
+damaged_bottle_o_energy, #64944a
+damaged_crystallized_experience, #7681c
+damaged_hardened_metal, #222222
+damaged_quantized_magnet, #160b3d
+damaged_quantum_bubble, #2a0580
+damaged_quantum_storage_component, #2d0a9b
+hardened_metal, #5b5b5b
+liquid_quantum_metal_bucket, #9a96a5
+quantized_magnet, #23165b
+quantum_boots, #1e0764
+quantum_bubble, #3d0ab5
+quantum_chestplate, #1f0868
+quantum_helmet, #19046b
+quantum_ingot, #32059b
+quantum_leggings, #190461
+quantum_mechanism, #3639a5
+quantum_storage_component, #340bb4
+quantum_upgrade_template, #3428a5

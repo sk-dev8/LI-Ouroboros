@@ -1,0 +1,595 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_1"
+	group: "2DA2F4F4985FC2B1"
+	icon: "immersiveengineering:alloy_smelter"
+	id: "633C654BB1D5232B"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2B3A336FC6680750"]
+			description: ["now that you have a crafting table you can afford to start the real game!"]
+			id: "485C99D5A8D92750"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "0BB98CFA753FB0A8"
+				item: "minecraft:crafting_table"
+				type: "item"
+			}]
+			title: "Bench O' Crafting"
+			x: -1.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["485C99D5A8D92750"]
+			description: [
+				"Use some plywood to make yourself those supple wooden tools!"
+				""
+				"they'll be very useful for progression from this point onward!"
+			]
+			icon: {
+				Count: 1
+				id: "farmersdelight:flint_knife"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "058C7F74967A5C05"
+			tasks: [
+				{
+					id: "3FC4D0CD5A7AE5BF"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "52C64DC474F4BBD1"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6BCDBF2A1F38340D"
+					item: {
+						Count: 1
+						id: "farmersdelight:flint_knife"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Real Tools!"
+			x: -1.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["058C7F74967A5C05"]
+			description: [
+				"Get it?"
+				"like abracadabra but with brooms."
+				"ill get to the quest now... :["
+				""
+				""
+				"youll just sweep the floor with it, get some carpet dust, maybe a couple silverfish!"
+				"you can also use some of that copper to make a cleaver!"
+			]
+			id: "4716B14435967422"
+			tasks: [{
+				id: "2A64581E142B9236"
+				item: {
+					Count: 1
+					id: "minecraft:brush"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Abraca-Broom"
+			x: -1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4716B14435967422"]
+			description: [
+				"Time to get some food!"
+				""
+				"using a cleaver to kill a mob gives you a corpse, which you can butcher for food!"
+				""
+				"i suggest butchering silverfish, cause they're easy to butcher, you just place the corpse down"
+				"and right click with the cleaver, youll get some silverfish chunks and its head!"
+				""
+				"the head can be crushed into bones for some good bonemeal"
+			]
+			icon: {
+				Count: 1
+				id: "butchery:copper_cleaver"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "24E0D817F111AC22"
+			tasks: [
+				{
+					id: "73EDF1BA998D52DA"
+					item: {
+						Count: 1
+						id: "butchery:copper_cleaver"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "27315BC5019F33EF"
+					item: "butchery:raw_silverfish_chunks"
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4716B14435967422"]
+			description: [
+				"You can use Carpet Dust to craft some cool things!"
+				""
+				"but youll mostly use it to get clay to progress"
+			]
+			id: "739C6BC6250D4F22"
+			tasks: [{
+				id: "00A247CA570DCE3A"
+				item: "kubejs:carpet_dust"
+				type: "item"
+			}]
+			title: "Sweepy Sweepy"
+			x: -1.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["058C7F74967A5C05"]
+			description: [
+				"Crafting Together 4 Scrapwood Boards and 1 Scrapwood Stick"
+				"you get a Propeller!"
+				""
+				"right clicking it onto some Plywood gets you a encased fan!"
+				"you can use this to make a washing setup!"
+			]
+			id: "4A020C5ECED2D5D4"
+			tasks: [{
+				id: "16596194191E6827"
+				item: "create:propeller"
+				type: "item"
+			}]
+			title: "You Spin Me Right Round"
+			x: 0.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"4A020C5ECED2D5D4"
+				"03BB8687D90F1110"
+			]
+			description: [
+				"you know the deal with the encased fan here.."
+				""
+				"you should  know whats next, no need to babble an explanation to something you already know"
+			]
+			icon: "create:encased_fan"
+			id: "169578CE2EB2050A"
+			tasks: [
+				{
+					id: "7A28AEBD7AEEF60D"
+					item: "create:encased_fan"
+					type: "item"
+				}
+				{
+					id: "50B9315EE1D5FCC0"
+					item: "create:hand_crank"
+					type: "item"
+				}
+			]
+			title: "This Blows"
+			x: 0.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"169578CE2EB2050A"
+				"739C6BC6250D4F22"
+			]
+			description: [
+				"Clay is nice."
+				"i like Clay"
+			]
+			id: "4705E3DE85224578"
+			tasks: [{
+				id: "3B5F86E3D31B85F9"
+				item: "minecraft:clay_ball"
+				type: "item"
+			}]
+			title: "Ceramics!"
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["169578CE2EB2050A"]
+			description: [
+				"Real doesnt always mean its &lGood&r"
+				""
+				"but whatever floats your boat i guess"
+			]
+			icon: "neapolitan:strawberries"
+			id: "49A4E7E18A286259"
+			tasks: [
+				{
+					id: "649276CB0B1349C1"
+					item: "neapolitan:strawberry_pips"
+					type: "item"
+				}
+				{
+					id: "7F510C5B0EAA41A1"
+					item: "berry_good:sweet_berry_pips"
+					type: "item"
+				}
+			]
+			title: "Actual Food!"
+			x: 2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["169578CE2EB2050A"]
+			description: [
+				"New Stuff!"
+				""
+				"craft it and continue with progression"
+				"same old, same old"
+			]
+			id: "2C9770A1EB61825D"
+			tasks: [
+				{
+					id: "5EFF93347D205638"
+					item: "gtceu:empty_wooden_form"
+					type: "item"
+				}
+				{
+					id: "544B6FDD43CB0BC3"
+					item: "gtceu:brick_wooden_form"
+					type: "item"
+				}
+			]
+			title: "Brick Making"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"4705E3DE85224578"
+				"2C9770A1EB61825D"
+			]
+			description: [
+				"alright so, you use the brick form to make a clay brick"
+				""
+				"you then cook it in the blast furnace you have, and bam."
+				"a brick"
+			]
+			id: "714A359EC4D4D65F"
+			tasks: [{
+				id: "28806DD7511E874C"
+				item: "ouro:clay_brick"
+				type: "item"
+			}]
+			title: "Half Brick"
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["714A359EC4D4D65F"]
+			id: "3ABDF9A054541FB9"
+			tasks: [{
+				id: "7ACE8FEA02207959"
+				item: "minecraft:brick"
+				type: "item"
+			}]
+			title: "Half Brick Episode 2"
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4705E3DE85224578"]
+			description: [
+				"didnt expect this, did you?"
+				""
+				"clay blocks will be used a couple times i guess. but anyways next quest!"
+			]
+			id: "46A5ABAC042A6525"
+			tasks: [{
+				id: "6CF2B6D28084F210"
+				item: "minecraft:clay"
+				type: "item"
+			}]
+			title: "IClay™"
+			x: -2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["46A5ABAC042A6525"]
+			description: [
+				"Terracotta..."
+				""
+				"yay..."
+				""
+				"just right click it with bricks already so we can move on"
+			]
+			id: "1E0F49D5A1BC9651"
+			tasks: [{
+				id: "1357CFB7C27B1DC2"
+				item: "minecraft:terracotta"
+				type: "item"
+			}]
+			title: "IClay Pro™"
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"3ABDF9A054541FB9"
+				"1E0F49D5A1BC9651"
+			]
+			description: [
+				"Yay almost done with this chapter!"
+				""
+				"just use these to construct the kiln and we can move on!"
+			]
+			id: "6FB3830304D65EBC"
+			tasks: [{
+				id: "3B9E6F1566D2BD56"
+				item: "immersiveengineering:alloybrick"
+				type: "item"
+			}]
+			title: "New Bricks™"
+			x: -1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6FB3830304D65EBC"]
+			description: ["nothing much to say here, just make the kiln"]
+			icon: "immersiveengineering:alloy_smelter"
+			id: "197465BA876F6421"
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "13A2404B7E614E5C"
+					item: {
+						Count: 1
+						id: "immersiveengineering:hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					icon: "immersiveengineering:alloy_smelter"
+					id: "0A9AEF25D9EBF5CF"
+					observe_type: 0
+					timer: 0L
+					title: "Alloy Kiln"
+					to_observe: "immersiveengineering:alloy_smelter"
+					type: "observation"
+				}
+			]
+			title: "Bigger Better Blast Furnace"
+			x: -1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"3ABDF9A054541FB9"
+				"1E0F49D5A1BC9651"
+			]
+			description: [
+				"i used to love these, but now there's stuff ive learned"
+				""
+				"&lINCLUDING WHAT NOT TO DO&r"
+				""
+				"so i probably will make this a meh source of sweetberries or strawberries, dont hope for much"
+			]
+			id: "3283F89E53DB5460"
+			tasks: [{
+				id: "3815311858747A32"
+				item: "botanypots:terracotta_botany_pot"
+				type: "item"
+			}]
+			title: "Flower Pot but useful"
+			x: -1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2C9770A1EB61825D"
+				"3ABDF9A054541FB9"
+			]
+			description: ["gregtech is kinda confusing to me, but i understand it enough to make you guys suffer through it!"]
+			id: "246D868528238D5D"
+			tasks: [{
+				id: "4FE309D7C65AE1D8"
+				item: "gtceu:fireclay_dust"
+				type: "item"
+			}]
+			title: "Bricks but Dusty"
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["246D868528238D5D"]
+			description: [
+				"after all, whats a modpack dev but another way to say \"bully\""
+				""
+				"ahh im kidding! hope you have fun with some of the gregtech to come in later chapters!"
+			]
+			id: "36C202EFEE8002FD"
+			tasks: [{
+				id: "0CE1BC4EC9C57E0B"
+				item: "gtceu:compressed_fireclay"
+				type: "item"
+			}]
+			title: "Hotter Bricks"
+			x: 2.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"197465BA876F6421"
+				"36C202EFEE8002FD"
+			]
+			description: [
+				"Cool new bricks!"
+				""
+				"use these for the next multiblock"
+			]
+			id: "0FE5D768391CF65D"
+			tasks: [{
+				id: "5D0CC4EC51FA246F"
+				item: "gtceu:firebrick"
+				type: "item"
+			}]
+			title: "Burning Bricks!"
+			x: -1.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["0FE5D768391CF65D"]
+			description: ["you know the deal, just continue on"]
+			id: "708F17254EF6438A"
+			tasks: [{
+				id: "5AC6D067016A2FC9"
+				item: "gtceu:firebricks"
+				type: "item"
+			}]
+			title: "Kiln... But Better I Guess?"
+			x: -1.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["708F17254EF6438A"]
+			description: [
+				"Tadaaah!"
+				" "
+				"a big &lbig&r BIG &lBIG&r hurdle!"
+				""
+				"you can do it, i &l(&omoderately&r)&r believe in you!"
+			]
+			icon: "gtceu:primitive_blast_furnace"
+			id: "259737F83B02F7D6"
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "0BF2D298AC1C89DC"
+					item: "gtceu:primitive_blast_furnace"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "6CA1F28101C3F407"
+					item: { Count: 32, id: "gtceu:firebricks" }
+					type: "item"
+				}
+			]
+			title: "Even Bigger Blast Furnace"
+			x: -1.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["058C7F74967A5C05"]
+			id: "7F4C7FD82D5E66C9"
+			tasks: [{
+				id: "2932E7B45804A57D"
+				item: "ouro:small_sponge"
+				type: "item"
+			}]
+			title: "New Sponge™"
+			x: 2.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["7F4C7FD82D5E66C9"]
+			id: "03BB8687D90F1110"
+			tasks: [{
+				id: "4251FCB651CE50B8"
+				item: "minecraft:sponge"
+				type: "item"
+			}]
+			title: "Big Sponge!"
+			x: 2.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"197465BA876F6421"
+				"5F5C992B695A20DB"
+			]
+			id: "3E1704E5E89241E5"
+			tasks: [{
+				id: "0DEC3CBBBF898E26"
+				item: "kubejs:heated_concrete"
+				type: "item"
+			}]
+			title: "Melty Rocks"
+			x: -3.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["60A1BBF3397C8058"]
+			id: "77FC3A334ED90C87"
+			tasks: [{
+				id: "252F524223D55173"
+				item: "ceramicbucket:unfired_clay_bucket"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["77FC3A334ED90C87"]
+			id: "5F5C992B695A20DB"
+			tasks: [{
+				id: "7CF6EEDBBD04E082"
+				item: "ceramicbucket:ceramic_bucket"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4705E3DE85224578"]
+			id: "60A1BBF3397C8058"
+			tasks: [{
+				id: "6F134C545E4EEDC3"
+				item: "gtceu:compressed_clay"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.5d
+		}
+	]
+	title: "Chapter 1"
+}

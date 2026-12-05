@@ -1,0 +1,91 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_4_wip"
+	group: "7424119D9CC43144"
+	hide_quest_until_deps_complete: true
+	icon: "minecraft:barrier"
+	id: "288D52B258330141"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"545CCF18C4C04B8A"
+				"555444F1BF81F2C2"
+				"202D4CDEDCFCB583"
+			]
+			description: [
+				"I congratulate you on finding the ACTUAL end of Alpha-1"
+				""
+				"tremendous job!"
+				""
+				"cya in alpha-2!!!"
+			]
+			id: "7CCAF47189BF8FE0"
+			shape: "gear"
+			size: 2.0d
+			subtitle: "For now..."
+			tasks: [{
+				id: "212508BA1A886B63"
+				item: "powah:thermo_generator_starter"
+				type: "item"
+			}]
+			title: "The End..."
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6A576D087E5B712F"]
+			id: "527CF6E00D2489AD"
+			tasks: [{
+				id: "6610A076B5DC7D3A"
+				item: "powah:dielectric_paste"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["527CF6E00D2489AD"]
+			id: "7AF4A6B14CB255F7"
+			tasks: [
+				{
+					id: "31274489C714747E"
+					item: "powah:dielectric_rod"
+					type: "item"
+				}
+				{
+					id: "5EAEF51771BF7374"
+					item: "powah:dielectric_rod_horizontal"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7AF4A6B14CB255F7"]
+			id: "555444F1BF81F2C2"
+			tasks: [{
+				id: "3AAF50C871B0B40D"
+				item: "powah:dielectric_casing"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7AF4A6B14CB255F7"]
+			id: "202D4CDEDCFCB583"
+			tasks: [{
+				id: "634FBE1C15123D3B"
+				item: "powah:capacitor_basic"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -2.5d
+		}
+	]
+	title: "Chapter 4 (W.I.P)"
+}

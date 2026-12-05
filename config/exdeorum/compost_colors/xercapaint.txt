@@ -1,0 +1,7 @@
+// Compost colors for xercapaint. You may add your own colors, change existing ones, or remove colors that aren't needed.
+item_canvas, #ffffff
+item_canvas_large, #ffffff
+item_canvas_long, #ffffff
+item_canvas_tall, #ffffff
+item_easel, #ffffb4
+item_palette, #ffffff

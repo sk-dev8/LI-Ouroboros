@@ -1,0 +1,13 @@
+// Compost colors for create_creative. You may add your own colors, change existing ones, or remove colors that aren't needed.
+creatite_dust, #cd1f7f
+creatite_ingot, #f43d80
+creative_alloy, #a830ff
+ender_flour, #f0e8aa
+enderonium_dust, #6666
+heavy_dust, #7a343a
+miniature_black_hole, #e89341
+pure_enderonium, #4454
+soul, #c0f2f8
+soul_infused_ingot, #82f7fe
+vanadium_ingot, #9ae8ff
+vanadium_nugget, #93e1ff
